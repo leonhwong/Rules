@@ -1,7 +1,0 @@
-#!name=Telegram Rules
-#!desc=Telegram ASN Diffluence
-
-[Rule]
-IP-ASN,62041,𝐍𝐋,no-resolve
-IP-ASN,59930,𝐔𝐒,no-resolve
-IP-ASN,62014,𝐒𝐆,no-resolve
