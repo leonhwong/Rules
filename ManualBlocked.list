@@ -1,3 +1,16 @@
+# 友盟 - 移动统计
+DOMAIN,ulogs.umeng.com
+DOMAIN,ulogs.umengcloud.com
+DOMAIN,cnlogs.umeng.com
+DOMAIN,cnlogs.umengcloud.com
+
+# 友盟 - 崩溃及性能监控
+DOMAIN,errlog.umeng.com
+DOMAIN,errnewlog.umeng.com
+
+# 极光 - 统计及数据上报
+DOMAIN-WILDCARD,*stats*.jpush.cn
+
 DOMAIN,1-api-red.xunlei.com
 DOMAIN,gather.xueanquan.com
 DOMAIN,graph.facebook.com
@@ -50,7 +63,6 @@ DOMAIN-KEYWORD,guanggao
 DOMAIN-KEYWORD,httpdns
 DOMAIN-KEYWORD,huatuo
 DOMAIN-KEYWORD,icity
-DOMAIN-KEYWORD,jpush
 DOMAIN-KEYWORD,luban
 DOMAIN-KEYWORD,miaozhen
 DOMAIN-KEYWORD,newmall
@@ -59,7 +71,6 @@ DOMAIN-KEYWORD,richmanapi
 DOMAIN-KEYWORD,richmanrules
 DOMAIN-KEYWORD,sensor
 DOMAIN-KEYWORD,tongdun
-DOMAIN-KEYWORD,umeng
 DOMAIN-KEYWORD,usage
 # 小k智能
 USER-AGENT,%E5%B0%8Fk%E6%99%BA%E8%83%BD*
