@@ -59,10 +59,8 @@ USER-AGENT,MTopSDK*
 USER-AGENT,Munion*
 # QQ浏览器
 USER-AGENT,QQ%E6%B5%8F%E8%A7%88%E5%99%A8*
-USER-AGENT,QYUniversalFramework*
 USER-AGENT,SensorsAnalytics*
 USER-AGENT,ShadowTrackerExtra*
-USER-AGENT,TencentConnect*
 USER-AGENT,YHOO*
 DEST-PORT,19000
 AND,((DOMAIN-SUFFIX,2q10.com), (NOT,((DOMAIN-KEYWORD,ical-cdn))), (NOT,((DOMAIN-KEYWORD,weather-cdn))), (NOT,((DOMAIN-KEYWORD,weather-push)))),
